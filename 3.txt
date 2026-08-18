@@ -1,1 +1,2 @@
-day2 work shop
+day2 workshop
+git workshop for 3rd Sem students
